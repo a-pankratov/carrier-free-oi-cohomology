@@ -57,7 +57,7 @@ substrateless-oi-cohomology/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/xapankratov/substrateless-oi-cohomology.git
+git clone https://github.com/a-pankratov/substrateless-oi-cohomology.git
 cd substrateless-oi-cohomology
 ```
 
@@ -109,7 +109,7 @@ If you use, adapt, or build upon the theoretical framework, terminology, or soft
   author  = {Pankratov, Anatoly},
   title   = {Topological Selection and Forceless Causality: {{C}}ech Cohomology and the Minimum Description Length Variational Principle in Substrateless Onto-Information Theory},
   year    = {2026},
-  url     = {https://github.com/xapankratov/substrateless-oi-cohomology}
+  url     = {https://github.com/a-pankratov/substrateless-oi-cohomology}
 }
 ```
 
