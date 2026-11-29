@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "Topological Selection and Forceless Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Substrateless Onto-Information Theory"
+message: "If you use, adapt, or build upon this theoretical framework, manuscript, or software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Pankratov"
+    given-names: "Anatoly"
+    orcid: "https://orcid.org/0009-0001-2072-1599"
+    email: "xapankratov@gmail.com"
+    city: "Moscow"
+    country: "RU"
+version: 1.0.0
+date-released: "2026-11-29"
+repository-code: "https://github.com/xapankratov/substrateless-oi-cohomology"
+url: "https://github.com/xapankratov/substrateless-oi-cohomology"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "substrateless onto-information"
+  - "Čech cohomology"
+  - "Minimum Description Length"
+  - "forceless causality"
+  - "Emergent Onto-Complex"
+  - "contextuality"
+  - "phase decay"
+  - "sheaf theory"
+abstract: >-
+  Formal variational-topological model and Python simulations of structural
+  stability and forceless governance in complex physical, cognitive, and social
+  systems within the paradigm of Substrateless Onto-Information (OI). By
+  synthesizing Čech sheaf cohomology on gauge A-torsors and the Minimum
+  Description Length (MDL) principle, the model proves that macroscopic
+  integrity is preserved if and only if the first Čech cohomology group vanishes,
+  while non-trivial cohomological obstructions trigger a forceless phase decay
+  into locally consistent Synchronous Onto-Initiation (SOI) events.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Pankratov"
+      given-names: "Anatoly"
+      orcid: "https://orcid.org/0009-0001-2072-1599"
+  title: "Topological Selection and Forceless Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Substrateless Onto-Information Theory"
+  year: 2026
+  url: "https://github.com/xapankratov/substrateless-oi-cohomology"
