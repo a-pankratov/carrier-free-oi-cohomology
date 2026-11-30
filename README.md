@@ -41,8 +41,8 @@ where:
 ```text
 substrateless-oi-cohomology/
 ├── paper/
-│   ├── substrateless_oi_cech_mdl.tex    # Complete universal LaTeX source (article class)
-│   ├── substrateless_oi_cech_mdl.pdf    # Compiled PDF manuscript
+│   ├── substrateless-oi-cohomology.tex    # Complete universal LaTeX source (article class)
+│   ├── substrateless-oi-cohomology.pdf    # Compiled PDF manuscript
 │   └── LICENSE-CC-BY-4.0.txt            # CC BY 4.0 license for the paper and theoretical text
 ├── src/
 │   ├── z2_triangle_benchmark.py         # Exact analytical benchmark over Z_2 (Section 4.1)
