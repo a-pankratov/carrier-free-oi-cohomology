@@ -62,7 +62,7 @@ substrateless-oi-cohomology/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/xapankratov/substrateless-oi-cohomology.git
+git clone https://github.com/a-pankratov/substrateless-oi-cohomology.git
 cd substrateless-oi-cohomology
 ```
 
@@ -86,8 +86,8 @@ python src/random_graph_phase_decay.py --nodes 12 --prob 0.35 --lambda-rigidity 
 ### 4. Compile the LaTeX Manuscript
 ```bash
 cd paper
-pdflatex substrateless_oi_cech_mdl.tex
-pdflatex substrateless_oi_cech_mdl.tex
+pdflatex substrateless-oi-cohomology.tex
+pdflatex substrateless-oi-cohomology.tex
 ```
 
 ---
