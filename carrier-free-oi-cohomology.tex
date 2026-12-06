@@ -1,0 +1,370 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns}
+\usepackage[colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue!70!black]{hyperref}
+\usepackage{orcidlink}
+\usepackage{ragged2e}
+
+% Theorem environments
+\theoremstyle{plain}
+\newtheorem{Axiom}{Axiom}
+\newtheorem{Theorem}{Theorem}
+
+\theoremstyle{definition}
+\newtheorem{Definition}{Definition}
+
+% Safe column types for standard tabular
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+% Title and author metadata
+\title{\textbf{Topological Selection and Non-Forceful Causation: Čech Cohomology and the Minimum Description Length Variational Principle in the Theory of Carrier-Free Onto-Information}}
+
+\author{
+  Anatoly Pankratov\,\orcidlink{0009-0001-2072-1599}\thanks{Independent Researcher, Moscow, Russia. Email: \texttt{xapankratov@gmail.com}. Research programme: \emph{Theory of Carrier-Free Onto-Information (OI)} (foundational manifesto: \href{https://doi.org}{DOI: 10.5281/zenodo.24793964}).}
+}
+
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper formulates a formal variational-topological core of structural stability and non-forceful control in physical, cognitive, and institutional systems within the \emph{Theory of Carrier-Free Onto-Information (OI)} research programme~\cite{Pankratov2026a}. Building upon a two-tier regulative architecture comprising the Logic Framework (LF) and the Action Framework (AF), we integrate Čech cohomology for sheaves of gauge torsors with the Minimum Description Length (MDL) principle and introduce the onto-action functional $\mathcal{S}_{\mathrm{AF}}$. We prove a theorem on the topological phase decay of Emergent Onto-Complexes (EOCs): the macroscopic integrity of any structure is preserved if and only if the first Čech cohomology group is trivial, $\check{H}^1(\mathcal{U}, \mathcal{A}) = 0$. The emergence of cohomological obstructions ($[g] \neq 0$) initiates a non-forceful phase decay of a global entity into a sequence of locally consistent Synchronous Onto-Initiation (SOI) events. The results are verified analytically over the group $\mathbb{Z}_2$ and numerically on random contextual graphs. A comprehensive exposition of the programme and related studies are presented in~\cite{Pankratov2026a,Pankratov2026_survey}.
+
+\vspace{0.5em}
+\noindent\textbf{Keywords:} carrier-free onto-information; Čech cohomology; Minimum Description Length (MDL); non-forceful causation; Emergent Onto-Complex; contextuality; phase decay
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+
+Overcoming the limitations of purely forceful local descriptions in quantum mechanics (Kochen--Specker contextuality~\cite{Kochen1967}, the Aharonov--Bohm effect~\cite{Aharonov1959}), the thermodynamics of computation (Landauer's principle~\cite{Landauer1961,Bajaj2026}), and complex systems science, the \emph{Theory of Carrier-Free Onto-Information (OI)} research programme~\cite{Pankratov2026a} postulates the ontological primacy of objective relational structures and dispenses with the classical notion of \emph{substance-as-substrate}. Stable entities emerge as global sheaf sections selected by a variational principle of extreme algorithmic compactness~\cite{Zaghi2025}.
+
+This article synthesizes the results of related programme studies across the foundations of quantum mechanics, philosophy of mind and Landauer's limit, downward mental causation, and sheaf macrosociology~\cite{Pankratov2026_survey}. We address the formal problem of how an energy-free reconfiguration of topological boundary conditions can redirect the evolution of a complex system while strictly preserving the causal closure of the physical world. Table~\ref{tab:glossary} summarizes the standardized terminology of OI theory; detailed philosophical and methodological foundations are provided in the foundational work~\cite{Pankratov2026a}.
+
+\begin{table}[H]
+\centering
+\caption{Standardized terminology and abbreviations of the Theory of Carrier-Free Onto-Information (OI)~\cite{Pankratov2026a}.}
+\label{tab:glossary}
+\begin{tabular}{@{}>{\bfseries\raggedright\arraybackslash}p{1.7cm}L{5.5cm}L{7.5cm}@{}}
+\toprule
+\textrm{\textbf{Abbr.}} & \textbf{Term} & \textbf{Formal Role in the Model} \tabularnewline
+\midrule
+OI & Carrier-free onto-information & Objective, energy-free relational primitive devoid of substance-as-substrate \tabularnewline
+LF & Logic Framework & Timeless alethic meta-topology (universal topos) of consistent relations \tabularnewline
+AF & Action Framework & Variational optimization operator minimizing algorithmic complexity \tabularnewline
+PLA & Principle of Least Action & Classical physical limit of the Action Framework \tabularnewline
+FOC & Free Onto-Complex & Unconstrained coherent cluster of Onto-Monads inside the LF \tabularnewline
+CTI & Contextual Topological Invariant & Open subset $U_i$ defining local compatibility boundary conditions \tabularnewline
+SIR & Synchronous Informational Resonance & Isomorphic alignment (sheafification) between an FOC and local CTIs \tabularnewline
+SOI & Synchronous Onto-Initiation & Invariant phase compaction fixing local energy-momentum parameters \tabularnewline
+OM & Onto-Monad & Indivisible, carrier-free elementary quantum of pure relations \tabularnewline
+EOC & Emergent Onto-Complex & Coherent macroscopic global section $S \in \mathcal{F}(X)$ sustained by SOI cycles \tabularnewline
+HL-EOC & High-Level Emergent Onto-Complex & Macro-social institution compressing $\mathcal{O}(N^2)$ combinatorial complexity \tabularnewline
+MDL & Minimum Description Length & Computable statistical approximation of Kolmogorov complexity $K(x)$ \tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Axiomatic Basis of Carrier-Free Onto-Information}
+
+The formal architecture of OI theory is defined by four fundamental postulates:
+
+\begin{Axiom}[Primitive Relational Invariant]
+The elementary unit of being is the Onto-Monad (OM)---an indivisible, carrier-free quantum of pure relations possessing neither rest mass nor spatial extension, rendering the notion of substance-as-substrate redundant~\cite{Pankratov2026a}.
+\end{Axiom}
+
+\begin{Axiom}[Two-Tier Regulative Architecture]
+The dynamics and structure of onto-information are governed by two orthogonal operators: (1) the \textbf{Logic Framework (LF)}---a timeless alethic meta-topos of consistent relational clusters (Free Onto-Complexes, FOCs); and (2) the \textbf{Action Framework (AF)}---a pre-physical variational engine minimizing algorithmic Kolmogorov complexity and generalizing the Principle of Least Action (PLA)~\cite{Pankratov2026a}.
+\end{Axiom}
+
+\begin{Axiom}[Chain of Local Manifestation]
+The transition of non-spatial structures into the physical chronotope proceeds via the sheaf sequence:
+\begin{equation}
+\mathrm{FOC} \;\xrightarrow{\;\mathrm{CTI}\;}\; \mathrm{SIR} \;\xrightarrow{\;\mathrm{AF}\;}\; \mathrm{SOI},
+\end{equation}
+where local Contextual Topological Invariants (CTIs) align with an FOC through Synchronous Informational Resonance (SIR), culminating in invariant phase compaction (Synchronous Onto-Initiation, SOI) that localizes physical parameters of mass and momentum~\cite{Pankratov2026a}.
+\end{Axiom}
+
+\begin{Axiom}[Emergent Onto-Complex]
+Macroscopic objects (EOCs) and macro-social institutions (High-Level EOCs, HL-EOCs) exist as coherent global sections of relational sheaves continuously reproduced in a high-frequency cycle of SOI iterations~\cite{Pankratov2026a,Pankratov2026_survey}.
+\end{Axiom}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Variational Formalism of the Action Framework: The Functional \texorpdfstring{$\mathcal{S}_{\mathrm{AF}}$}{SAF}}
+
+Let $X$ be a discrete or topological space of base nodes (Onto-Monads or elementary observable contexts) equipped with an open cover $\mathcal{U} = \{U_i\}_{i \in I}$, where each open set $U_i$ specifies a local Contextual Topological Invariant (CTI). Pairwise and triple intersections are denoted by $U_{ij} = U_i \cap U_j$ and $U_{ijk} = U_i \cap U_j \cap U_k$, respectively.
+
+\begin{Definition}[Configuration Sheaf $\mathcal{F}$ and Gauge $\mathcal{A}$-Torsor]
+Let $\mathcal{A}$ be a sheaf of abelian groups (representing gauge transformations and structural compatibility corrections) on $X$, and let $\mathcal{F}$ be a sheaf of non-empty local $\mathcal{A}$-torsors of admissible configurations in the Logic Framework (LF) satisfying the following conditions:
+\begin{enumerate}
+\item To each open set $U_i$ is assigned a set of compatible local sections $\mathcal{F}(U_i)$ on which the abelian group $\mathcal{A}(U_i)$ acts freely and transitively: $(h, s) \mapsto h \cdot s$.
+\item For every inclusion $V \subseteq U$, a restriction morphism $\rho^U_V : \mathcal{F}(U) \to \mathcal{F}(V)$ is defined, satisfying functoriality ($\rho^U_U = \mathrm{id}_{\mathcal{F}(U)}$, $\rho^V_W \circ \rho^U_V = \rho^U_W$ for $W \subseteq V \subseteq U$) and equivariance with respect to the $\mathcal{A}$-action:
+\begin{equation}
+\rho^U_V(h \cdot s) = \mathrm{res}^U_V(h) \cdot \rho^U_V(s), \qquad \forall h \in \mathcal{A}(U),\; s \in \mathcal{F}(U),
+\end{equation}
+where $\mathrm{res}^U_V : \mathcal{A}(U) \to \mathcal{A}(V)$ denotes the restriction morphism of the gauge sheaf. For brevity, on intersections $U_{ij} \subseteq U_i$ we write $\rho_{ij} \equiv \rho^{U_i}_{U_{ij}}$.
+\end{enumerate}
+\end{Definition}
+
+By virtue of the free and transitive action of $\mathcal{A}(U_{ij})$ on the stalks of the torsor $\mathcal{F}(U_{ij})$, for any pair of local sections $s_i \in \mathcal{F}(U_i)$ and $s_j \in \mathcal{F}(U_j)$ on a non-empty intersection $U_{ij} \neq \emptyset$, there exists a unique transition gauge element $g_{ij} \in \mathcal{A}(U_{ij})$ such that
+\begin{equation}
+\rho_{ji}(s_j) = g_{ij} \cdot \rho_{ij}(s_i).
+\label{eq:torsor_diff}
+\end{equation}
+The compatibility of restrictions $\rho_{ij}(s_i) = \rho_{ji}(s_j)$ is equivalent to the condition $g_{ij} = 0_{\mathcal{A}(U_{ij})}$. Since Kolmogorov complexity $K(x)$ is algorithmically uncomputable, the Action Framework (AF) operationalizes extremal optimization via its computable statistical approximation---the Minimum Description Length $L_{\mathrm{MDL}}$~\cite{Rissanen1978,Li2008}.
+\begin{Definition}[Onto-Action Functional $\mathcal{S}{\mathrm{AF}}$]
+For an arbitrary family of local sections ${s_i}{i \in I}$ defined over a cover $\mathcal{U}$, the onto-action functional of the Action Framework is given by
+\begin{equation}
+\mathcal{S}{\mathrm{AF}}\big[{s_i}, \mathcal{U}\big] = L{\mathrm{MDL}}^{\mathrm{eff}}\big({s_i}, \mathcal{U}\big) + \lambda \sum_{i < j} \mathcal{D}\big(\rho_{ij}(s_i), \rho_{ji}(s_j)\big),
+\label{eq:saf}
+\end{equation}
+where $L_{\mathrm{MDL}}^{\mathrm{eff}}({s_i}, \mathcal{U})$ is the effective joint description length of the family of sections in bits, accounting for subadditive compression across compatible overlaps; $\mathcal{D} : \mathcal{F}(U_{ij}) \times \mathcal{F}(U_{ij}) \to \mathbb{R}{\ge 0}$ is an $\mathcal{A}(U{ij})$-invariant informational divergence metric ($\mathcal{D}(x, y) = 0 \iff x = y$)~\cite{Zaghi2025}; and $\lambda > 0$ is the topological rigidity constant of the AF.
+\end{Definition}
+If the family ${s_i}{i \in I}$ satisfies the gluing condition $\rho{ij}(s_i) = \rho_{ji}(s_j)$ on all intersections $U_{ij}$, then by the sheaf gluing axiom there exists a unique global section $S \in \mathcal{F}(X)$ such that $\rho^X_{U_i}(S) = s_i$. In this regime, the penalty term in Eq.~\eqref{eq:saf} vanishes, and the effective description length compresses to a subadditive value by eliminating redundant rule specifications along boundaries:
+\begin{equation}
+L_{\mathrm{MDL}}^{\mathrm{eff}}\big({s_i}, \mathcal{U}\big) = L_{\mathrm{MDL}}(S) < \sum_{i \in I} L_{\mathrm{MDL}}(s_i).
+\end{equation}
+This emergent algorithmic compression gain acts as a carrier-free informational analogue of binding energy, sustaining the macroscopic Emergent Onto-Complex (EOC) within the physical chronotope~\cite{Pankratov2026a,Pankratov2026_survey}.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Čech Cohomology and the Topological Decay Theorem for EOCs}
+For an arbitrary choice of local sections ${s_i \in \mathcal{F}(U_i)}{i \in I}$, the family of elements $g = {g{ij} \in \mathcal{A}(U_{ij})}$ defined by Eq.~\eqref{eq:torsor_diff} forms a Čech $1$-cochain $g \in \check{C}^1(\mathcal{U}, \mathcal{A})$~\cite{Abramsky2011,Rosiak2022,Kharoof2023}. On every non-empty triple intersection $U_{ijk}$, the cochain $g$ automatically satisfies the Čech $1$-cocycle condition:
+\begin{equation}
+(\delta^1 g){ijk} = \mathrm{res}^{U{jk}}{U{ijk}}(g_{jk}) - \mathrm{res}^{U_{ik}}{U{ijk}}(g_{ik}) + \mathrm{res}^{U_{ij}}{U{ijk}}(g_{ij}) = 0,
+\end{equation}
+since the restriction morphisms $\rho$ are functorially consistent along closed loops $s_i \mapsto s_j \mapsto s_k \mapsto s_i$. Consequently, $g$ defines a canonical cohomological obstruction class $[g] \in \check{H}^1(\mathcal{U}, \mathcal{A})$ independent of the specific choice of local representatives ${s_i}$.
+\begin{Theorem}[Stability Criterion and Non-Forceful Phase Decay of EOCs]
+\label{thm:phase_decay}
+Let $\mathcal{F}$ be a sheaf of local $\mathcal{A}$-torsors over a context space $X$ equipped with a finite open cover $\mathcal{U} = {U_i}{i \in I}$. Then:
+\begin{enumerate}
+\item A global Emergent Onto-Complex $S \in \mathcal{F}(X)$ exists and forms a stable stationary state of the functional $\mathcal{S}{\mathrm{AF}}$ on the cover $\mathcal{U}$ if and only if the cohomological obstruction class vanishes: $[g] = 0 \in \check{H}^1(\mathcal{U}, \mathcal{A})$.
+\item When a non-trivial obstruction arises ($[g] \neq 0$), no global section exists ($\mathcal{F}(X) = \emptyset$). Moreover, if the mismatch penalty exceeds the subadditive compression loss threshold
+\begin{equation}
+\lambda \sum_{i < j} \mathcal{D}(\rho_{ij}(s_i), \rho_{ji}(s_j)) > \mathcal{E}{\mathrm{crit}}(\mathcal{U}, \mathcal{U}') \equiv \sum{\alpha \in \Lambda} L_{\mathrm{MDL}}(S_\alpha) - L_{\mathrm{MDL}}^{\mathrm{eff}}({s_i}, \mathcal{U}),
+\label{eq:crit_threshold}
+\end{equation}
+then variational minimization of $\mathcal{S}{\mathrm{AF}}$ induces a non-forceful phase decay of the global entity via topological refinement of the cover $\mathcal{U} \to \mathcal{U}' = {V\alpha}{\alpha \in \Lambda}$ into maximal connected subcomplexes, on each of which the induced obstruction class is trivial: $[g]\vert{V_\alpha} = 0 \in \check{H}^1(\mathcal{U}\vert_{V_\alpha}, \mathcal{A})$.
+\end{enumerate}
+\end{Theorem}
+\begin{proof}
+\emph{Part 1.} Necessity is immediate: if a global section $S \in \mathcal{F}(X)$ exists, setting $s_i = \rho^X_{U_i}(S)$ yields $\rho_{ij}(s_i) = \rho^X_{U_{ij}}(S) = \rho_{ji}(s_j)$, whence $g_{ij} = 0_{\mathcal{A}(U_{ij})}$ and $[g] = 0$. Conversely, suppose $[g] = 0 \in \check{H}^1(\mathcal{U}, \mathcal{A})$. By definition of the first Čech cohomology group, the $1$-cocycle $g$ is a $1$-coboundary: there exists a $0$-cochain $h = {h_i \in \mathcal{A}(U_i)}{i \in I}$ such that on every non-empty overlap $U{ij}$ one has
+\begin{equation}
+g_{ij} = \mathrm{res}^{U_i}{U{ij}}(h_i) - \mathrm{res}^{U_j}{U{ij}}(h_j).
+\end{equation}
+Applying the gauge shift $s'i = h_i \cdot s_i \in \mathcal{F}(U_i)$ to the initial local sections and using the equivariance of the restriction morphisms together with Eq.~\eqref{eq:torsor_diff} in additive notation for $\mathcal{A}$, on each intersection $U{ij}$ we find:
+\begin{equation}
+\begin{split}
+\rho_{ji}(s'_j) &= \mathrm{res}^{U_j}_{U_{ij}}(h_j) \cdot \rho_{ji}(s_j) \\
+&= \Big(\mathrm{res}^{U_i}_{U_{ij}}(h_i) - g_{ij}\Big) \cdot \Big(g_{ij} \cdot \rho_{ij}(s_i)\Big) \\
+&= \mathrm{res}^{U_i}_{U_{ij}}(h_i) \cdot \rho_{ij}(s_i) = \rho_{ij}(s'_i).
+\end{split}
+\end{equation}
+By the gluing axiom of the sheaf $\mathcal{F}$, the compatible family ${s'i}{i \in I}$ uniquely determines a global section $S \in \mathcal{F}(X)$ with zero mismatch $\mathcal{D}(\rho{ij}(s'i), \rho{ji}(s'j)) = 0$ for all pairs $(i, j)$, so $\mathcal{S}{\mathrm{AF}}$ attains its global minimum $L_{\mathrm{MDL}}(S)$.
+\emph{Part 2.} Let $[g] \neq 0$. Then no $0$-cochain ${h_i \in \mathcal{A}(U_i)}$ trivializes $g$, meaning there exists at least one non-zero mismatch $\mathcal{D}(\rho_{ij}(s_i), \rho_{ji}(s_j)) > 0$ along a closed cycle of overlaps for any family of local sections ${s_i}{i \in I}$ on the unrefined cover $\mathcal{U}$ (Kochen--Specker contextuality~\cite{Kochen1967,Pankratov2026_survey}), whence $\mathcal{F}(X) = \emptyset$.
+Upon transitioning to a refined cover $\mathcal{U}' = {V\alpha}{\alpha \in \Lambda}$ obtained by severing frustrated overlaps $U{ij}$ (removing the corresponding boundary edges from the nerve of the cover), the induced obstruction class vanishes on each connected component $V_\alpha$: $[g]\vert_{V_\alpha} = 0$. By Part~1, each component $V_\alpha$ admits a locally consistent section $S_\alpha \in \mathcal{F}(V_\alpha)$ with zero penalty, yielding a total onto-action value
+\begin{equation}
+\mathcal{S}{\mathrm{AF}}\big[{S\alpha}, \mathcal{U}'\big] = \sum_{\alpha \in \Lambda} L_{\mathrm{MDL}}(S_\alpha).
+\end{equation}
+Comparing this expression with Eq.~\eqref{eq:saf} under the threshold condition~\eqref{eq:crit_threshold} establishes the strict inequality
+\begin{equation}
+\mathcal{S}{\mathrm{AF}}\big[{S\alpha}, \mathcal{U}'\big] = \sum_{\alpha \in \Lambda} L_{\mathrm{MDL}}(S_\alpha) < \mathcal{S}{\mathrm{AF}}\big[{s_i}, \mathcal{U}\big].
+\end{equation}
+Consequently, variational minimization $\delta \mathcal{S}{\mathrm{AF}} = 0$ within the Action Framework drives the system purely non-forcefully from a quasi-global assembly into a sequence of locally consistent sections $S_\alpha \in \mathcal{F}(V_\alpha)$.
+\end{proof}
+\subsection{Analytical Benchmark: Contextual Triangle over \texorpdfstring{$\mathbb{Z}_2$}{Z2}}
+Consider the base space $X = {A, B, C}$ with binary states in $\mathbb{Z}_2 = {0, 1}$, open cover $U_1 = {A, B}$, $U_2 = {B, C}$, $U_3 = {C, A}$ (an elementary $3$-cycle contextuality scenario~\cite{Kharoof2023,Pankratov2026_survey}), constant gauge sheaf $\mathcal{A} = \underline{\mathbb{Z}}_2$, Hamming distance $\mathcal{D}(x, y) = \vert x - y \vert$, and rigidity constant $\lambda = 10$~bits. In each open set $U_i$, the torsor stalk $\mathcal{F}(U_i)$ consists of two admissible local configurations satisfying a prescribed parity rule.
+\begin{table}[H]
+\centering
+\caption{Comparative evaluation of the onto-action functional $\mathcal{S}{\mathrm{AF}}$ for consistent and contextual regimes over $\mathbb{Z}2$ ($\lambda = 10$~bits is the topological rigidity constant, EOC is Emergent Onto-Complex, AF is Action Framework, and SOI is Synchronous Onto-Initiation).}
+\label{tab:z2_calc}
+\begin{tabular}{@{}>{\bfseries\raggedright\arraybackslash}p{4.3cm}L{5.0cm}L{5.2cm}@{}}
+\toprule
+\textrm{\textbf{Model Parameter}} & \textbf{Scenario 1: Consistency} & \textbf{Scenario 2: Cyclic Negation} \tabularnewline
+\midrule
+Contextual parity rules & $A=B,; B=C,; C=A$ & $A \neq B,; B \neq C,; C \neq A$ \tabularnewline
+Čech $1$-cocycle $(g{12}, g{23}, g_{31})$ & $(0, 0, 0)$ & $(0, 0, 1)$ \tabularnewline
+Obstruction class $[g] \in \check{H}^1$ & $[g] = 0$ (trivial) & $[g] = 1 \neq 0$ (obstruction) \tabularnewline
+Global section $\mathcal{F}(X)$ & $S = (1, 1, 1)$ & $\mathcal{F}(X) = \emptyset$ \tabularnewline
+Assembly cost $\mathcal{S}_{\mathrm{AF}}$ & \textbf{3 bits} (compression gain: $3 < 6$) & \textbf{16 bits} ($6\text{ bits} + \lambda \cdot 1$) \tabularnewline
+Variational outcome of AF & Retention of global EOC & Non-forceful decay (locally: \textbf{2 bits}) \tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+As shown in Table~\ref{tab:z2_calc}, introducing a logical contradiction along a closed loop raises the cost of sustaining the unrefined cover from $3$ to $16$~bits (exceeding $\mathcal{E}_{\mathrm{crit}}$), prompting the AF operator to transition the system into a regime of local SOI events costing $2$~bits.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Computational Experiment: Simulating Phase Decay on Random Graphs}
+To verify Theorem~\ref{thm:phase_decay} on multi-node structures, we conducted numerical simulations of $\mathcal{S}_{\mathrm{AF}}$ dynamics on ensembles of random Erdős--Rényi contextual graphs $G(N, p)$ with $N = 12$ Onto-Monads, edge probability $p = 0.35$, and topological rigidity $\lambda = 10.0$~bits ($50$ independent realizations per value of the control parameter). Each edge $e = (u, v)$ defines a pairwise Contextual Topological Invariant $x_u \oplus x_v = c_e \pmod 2$, inducing a $\mathbb{Z}_2$-torsor structure of local sections.
+In the initial consistent state ($\eta = 0$), the parity rules $c_e$ are generated by a single global configuration $x^* \in \mathbb{Z}2^N$, guaranteeing triviality of the cohomology class ($[g] = 0$). A controlled density of local contradictions $\eta \in [0, 1]$ is then introduced by independently flipping edge parities $c_e \mapsto 1 - c_e$ with probability $\eta$. For each realization, exact combinatorial optimization is used to compute the minimum number of frustrated edges $n{\mathrm{frust}}$ (measuring the non-triviality of the Čech $1$-cocycle), the cost of maintaining the unrefined cover $\mathcal{S}{\mathrm{AF}}(\mathrm{glob}) = (N + 1) + \lambda \cdot n{\mathrm{frust}}$, and the cost of the optimal cover refinement $\mathcal{S}{\mathrm{AF}}(\mathrm{frag}) = \sum{\alpha} (\vert V_\alpha \vert + 1)$ after severing frustrated links.
+\begin{table}[H]
+\centering
+\caption{Numerical simulation results for the phase transition of an Emergent Onto-Complex (EOC) on random Erdős--Rényi contextual graphs ($N = 12$ nodes, edge probability $p = 0.35$, topological rigidity $\lambda = 10.0$~bits, averaged over $50$ realizations per contradiction density $\eta$). Here $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{glob}) \rangle$ and $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{frag}) \rangle$ denote ensemble-averaged onto-action functional values for the unrefined global cover and optimally fragmented cover, respectively, and $\langle \max \vert V_\alpha \vert / N \rangle$ is the normalized size of the largest unfrustrated component.}
+\label{tab:sim_results}
+\begin{tabular}{@{}C{2.8cm}C{2.9cm}C{2.7cm}C{2.7cm}C{2.7cm}@{}}
+\toprule
+\textbf{Contradiction Density $\eta$} & \textbf{Obstruction Share $\check{H}^1 \neq 0$ (\%)} & \textbf{$\langle \mathcal{S}_{\mathrm{AF}}(\mathrm{glob}) \rangle$ (bits)} & \textbf{$\langle \mathcal{S}_{\mathrm{AF}}(\mathrm{frag}) \rangle$ (bits)} & \textbf{$\langle \max \vert V_\alpha \vert / N \rangle$} \tabularnewline
+\midrule
+0.00 & 0.0 & 13.00 & 13.10 & 0.992 \tabularnewline
+0.10 & 84.0 & 32.40 & 13.06 & 0.995 \tabularnewline
+0.20 & 98.0 & 49.60 & 13.06 & 0.995 \tabularnewline
+0.30 & 98.0 & 50.40 & 13.08 & 0.993 \tabularnewline
+0.40 & 100.0 & 53.20 & 13.22 & 0.982 \tabularnewline
+0.50 & 100.0 & 51.80 & 13.16 & 0.985 \tabularnewline
+0.60 & 100.0 & 55.20 & 13.16 & 0.987 \tabularnewline
+0.70 & 98.0 & 54.60 & 13.06 & 0.995 \tabularnewline
+0.80 & 98.0 & 51.60 & 13.06 & 0.993 \tabularnewline
+0.90 & 100.0 & 55.40 & 13.14 & 0.983 \tabularnewline
+1.00 & 100.0 & 63.20 & 13.06 & 0.995 \tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+% Left Y-axis: Functional S_AF (in bits)
+\begin{axis}[
+width=0.76\textwidth,
+height=6.5cm,
+scale only axis,
+xlabel={Density of local contradictions $\eta$},
+ylabel={Onto-action functional $\langle \mathcal{S}{\mathrm{AF}} \rangle$ (bits)},
+xmin=0, xmax=1.0,
+ymin=5, ymax=70,
+xtick={0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0},
+grid=major,
+grid style={dashed, gray!25},
+axis y line*=left,
+legend style={
+at={(0.5,1.04)},
+anchor=south,
+legend columns=3,
+font=\footnotesize,
+draw=gray!40,
+/tikz/every even column/.append style={column sep=0.35cm}
+}
+]
+% Highlight narrow critical transition zone
+\fill[red!8] (axis cs:0,5) rectangle (axis cs:0.1,70);
+\node[anchor=north west, font=\scriptsize\itshape, text=red!70!black, align=left, text width=2.0cm] at (axis cs:0.01,68) {Critical\par transition\par ($\mathcal{E}{\mathrm{crit}}$)};
+% 1. Global assembly (unrefined cover)
+\addplot[color=black, mark=square*, mark size=2pt, line width=1.1pt] coordinates {
+(0.00, 13.00) (0.10, 32.40) (0.20, 49.60) (0.30, 50.40)
+(0.40, 53.20) (0.50, 51.80) (0.60, 55.20) (0.70, 54.60)
+(0.80, 51.60) (0.90, 55.40) (1.00, 63.20)
+};
+\addlegendentry{$\langle \mathcal{S}{\mathrm{AF}}(\mathrm{glob}) \rangle$}
+% 2. Refined regime (SOI decay plateau)
+\addplot[color=blue!75!black, mark=*, mark size=2pt, line width=1.1pt, dashed] coordinates {
+(0.00, 13.10) (0.10, 13.06) (0.20, 13.06) (0.30, 13.08)
+(0.40, 13.22) (0.50, 13.16) (0.60, 13.16) (0.70, 13.06)
+(0.80, 13.06) (0.90, 13.14) (1.00, 13.06)
+};
+\addlegendentry{$\langle \mathcal{S}{\mathrm{AF}}(\mathrm{frag}) \rangle$ (plateau)}
+% Dummy element for unified legend
+\addlegendimage{color=red!75!black, mark=triangle*, mark size=2.3pt, line width=1.0pt, dashdotted}
+\addlegendentry{$\check{H}^1 \neq 0$ (\%)}
+\end{axis}
+% Right Y-axis: Share of non-trivial cohomology H^1 != 0
+\begin{axis}[
+width=0.76\textwidth,
+height=6.5cm,
+scale only axis,
+xmin=0, xmax=1.0,
+ymin=0, ymax=112,
+xtick=\empty,
+ytick={0,20,40,60,80,100},
+ylabel={Cohomological obstruction $\check{H}^1 \neq 0$ (\%)},
+ylabel style={color=red!75!black},
+yticklabel style={color=red!75!black},
+axis y line*=right,
+axis x line=none
+]
+\addplot[color=red!75!black, mark=triangle*, mark size=2.3pt, line width=1.0pt, dashdotted] coordinates {
+(0.00, 0.0) (0.10, 84.0) (0.20, 98.0) (0.30, 98.0)
+(0.40, 100.0) (0.50, 100.0) (0.60, 100.0) (0.70, 98.0)
+(0.80, 98.0) (0.90, 100.0) (1.00, 100.0)
+};
+\end{axis}
+\end{tikzpicture}
+\caption{Topological phase decay of Emergent Onto-Complexes (EOCs) on random contextual graphs ($N=12$ nodes, edge probability $p=0.35$, topological rigidity $\lambda=10.0$~bits) as a function of local contradiction density $\eta$. Left axis: ensemble-averaged onto-action functional for the unrefined global cover $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{glob}) \rangle$ (solid black curve) and the fragmented regime $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{frag}) \rangle$ (dashed blue curve). Right axis: share of realizations with a non-trivial Čech cohomological obstruction $\check{H}^1 \neq 0$ (dash-dotted red curve). Above the critical threshold $\mathcal{E}{\mathrm{crit}}$ (shaded region), the rise in cohomological obstructions triggers a sharp jump in $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{glob}) \rangle$, initiating non-forceful cover refinement onto a constant minimal plateau of local Synchronous Onto-Initiation (SOI) events.}
+\label{fig:phase_transition}
+\end{figure}
+The simulation results presented in Table~\ref{tab:sim_results} and Figure~\ref{fig:phase_transition} reveal three fundamental dynamical regularities in the operation of the Action Framework:
+\begin{enumerate}
+\item \textbf{Threshold instability of the global section.} At $\eta = 0.00$, cohomological obstructions are absent across all realizations ($\check{H}^1 = 0$), and global assembly outperforms fragmentation ($\mathcal{S}_{\mathrm{AF}}(\mathrm{glob}) = 13.00 < 13.10$~bits due to subadditive compression relative to isolated components). However, even a weak injection of contradictions ($\eta = 0.10$) causes the probability of frustrated cycle formation to jump to $84.0\%$, reaching $100.0\%$ for $\eta \ge 0.40$.
+\item \textbf{Algorithmic barrier and penalty reset.} As $\eta$ increases, the cost of sustaining the unrefined complex rises sharply from $13.00$ to $63.20$~bits, crossing the critical threshold $\mathcal{E}{\mathrm{crit}}$ and rendering quasi-global assembly algorithmically suboptimal. The variational AF operator halts this growth via topological refinement ($\mathcal{U} \to \mathcal{U}'$), holding the fragmented regime on a constant minimal plateau $\langle \mathcal{S}{\mathrm{AF}}(\mathrm{frag}) \rangle \approx 13.06\text{--}13.22$~bits.
+\item \textbf{Preservation of local coherence upon loss of global gluing.} The normalized size of the largest connected component $\langle \max \vert V\alpha \vert / N \rangle \approx 0.982\text{--}0.995$ remains close to unity owing to the formation of an unfrustrated spanning tree. This mathematically confirms that when $[g] \neq 0$ arises, reality does not dissolve into structureless noise, but reorganizes into a tree-like network of locally consistent SOI events devoid of global closure.
+\end{enumerate}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Physical, Cognitive, and Institutional Interpretation}
+\subsection{Non-Forceful Mental Causation and Causal Closure of the Physical World}
+The variational-topological formalism developed above resolves a long-standing obstacle to grounding downward mental causation---its apparent conflict with the causal closure of the physical world and the covariant conservation of the stress-energy tensor $\nabla_\mu T^{\mu\nu} = 0$~\cite{Pankratov2026a,Pankratov2026_survey}. In classical mechanics, altering the trajectory of a material system requires applying an external four-force $F^\nu$ ($\nabla_\mu T^{\mu\nu} = F^\nu$). In the Theory of Carrier-Free Onto-Information (OI), dynamics are governed not solely by local force fields, but also by the global topology of the open cover $\mathcal{U}$ encoding Contextual Topological Invariants (CTIs)~\cite{Pankratov2026_survey}.
+Two experimentally confirmed quantum phenomena serve as direct physical analogues of such non-forceful control:
+\begin{itemize}
+\item \textbf{The Aharonov--Bohm effect~\cite{Aharonov1959}.} Electron interference fringes shift when traversing a region with zero electric and magnetic fields ($\mathbf{E} = 0, \mathbf{B} = 0$) yet a non-trivial topology of the vector potential $\mathbf{A}$ around a shielded solenoid. Observable statistics change without any local force acting on the particle, purely through non-trivial connection holonomy (a non-zero cohomology class on a multiply connected manifold)~\cite{Pankratov2026_survey}.
+\item \textbf{The delayed-choice quantum eraser~\cite{Scully1982,Kim2000}.} Selecting a detector configuration that erases which-path information reconfigures the open cover of observable contexts $\mathcal{U}$, mapping incompatible sets of observables into a consistent section without energy transfer or retrocausal signaling~\cite{Pankratov2026_survey}.
+\end{itemize}
+In the cognitive domain, consciousness functions as a high-level Emergent Onto-Complex (EOC) operating via a \emph{noetic macrocode} (qualia)---an ultra-compressed phenomenal interface optimized to bypass Landauer's thermodynamic limit within the human brain's metabolic ceiling of $\approx 20\text{ W}$~\cite{Landauer1961,Bajaj2026,Pankratov2026_survey}. As rigorously demonstrated in the language of fibered étale spaces $E_{\mathrm{LF}} \to X_{\mathrm{AF}}$~\cite{Pankratov2026_survey}, a volitional act injects no additional kinetic energy into synapses and does not violate local ATP energy balance. Instead, it executes a vertical gauge transformation ($g \in G_{\mathrm{LF}}$) that reconfigures the CTI atlas ($\mathcal{U} \mapsto \tilde{\mathcal{U}}$) within the Action Framework matrix governing neurophysiological processes. By modifying compatibility boundary conditions on intersections $U_{ij}$ and trivializing local cohomological obstructions, consciousness shifts the global minimum of the functional $\mathcal{S}{\mathrm{AF}}$ from one dynamical trajectory to another. Because all competing neurophysiological trajectories satisfy $\nabla\mu T^{\mu\nu} = 0$, selecting among them via topological CTI selection implements \emph{non-forceful (topological) causation} in full accordance with the causal closure of the physical world~\cite{Pankratov2026_survey}.
+\subsection{Institutional Crises as Cohomological Collapse}
+Because Theorem~\ref{thm:phase_decay} is formulated in invariant category-theoretic and topological terms, it applies equally to macroscopic social, legal, and economic systems, which in sheaf macrosociology constitute \emph{High-Level Emergent Onto-Complexes (HL-EOCs)}~\cite{North1990,Pankratov2026_survey}. A legal institution, monetary standard, or state apparatus remains stable as long as local norms, contracts, and agent expectations ($s_i \in \mathcal{F}(U_i)$) glue consistently across all overlapping jurisdictions $U_{ij}$, ensuring that $[g] = 0 \in \check{H}^1(\mathcal{U}, \mathcal{A})$.
+In this legitimate regime, an HL-EOC operates as a \emph{collective algorithmic macrocode}, compressing the quadratic complexity of pairwise communications $\mathcal{O}(N^2)$ into low-dimensional institutional rules and preventing the \emph{cognitive-entropic collapse} of society~\cite{Pankratov2026_survey}. Agents need not re-verify the legitimacy of every bilateral transaction, as subadditive description compression $L_{\mathrm{MDL}}(S) \ll \sum L_{\mathrm{MDL}}(s_i)$ holds. However, as internal normative contradictions accumulate (such as conflicts among formal statutes, informal practices, and economic incentives, or crises of dual power), frustrated cycles ($g_{ij} + g_{jk} + g_{ki} \neq 0$) emerge in the graph of social contexts.
+As demonstrated in Section~5, below the percolation threshold of non-trivial cycles, an institution maintains the appearance of unity through escalating bureaucratic coercion and transaction costs (growth of the penalty term $\lambda \sum \mathcal{D}(\rho_{ij}(s_i), \rho_{ji}(s_j))$). Once the critical threshold $\mathcal{E}{\mathrm{crit}}$ is exceeded, however, sustaining the unrefined cover becomes algorithmically untenable. An abrupt cohomological collapse ensues: without proportional external forceful intervention, the HL-EOC fragments into isolated local trust clusters ($V\alpha$), within each of which the condition $[g]\vert_{V_\alpha} = 0$ is temporarily restored~\cite{Pankratov2026_survey}.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusion}
+In this paper, the Theory of Carrier-Free Onto-Information (OI) research programme~\cite{Pankratov2026a} has been provided with a unified variational-topological core at the intersection of algebraic topology and algorithmic information theory. By introducing the onto-action functional $\mathcal{S}_{\mathrm{AF}}$ on sheaves of local $\mathcal{A}$-torsors and proving the topological decay theorem for Emergent Onto-Complexes, we have shown that the structural stability of any complex system---from quantum ensembles~\cite{Pankratov2026_survey} to neurocognitive interfaces~\cite{Pankratov2026_survey} and macro-social institutions~\cite{Pankratov2026_survey}---is equivalent to the vanishing of the first Čech cohomology group $\check{H}^1(\mathcal{U}, \mathcal{A}) = 0$ over its context cover.
+Numerical simulations on random contextual graphs over $\mathbb{Z}_2$ confirmed the existence of a sharp topological phase transition: above a critical density of local contradictions, the Action Framework minimizes algorithmic complexity not through forceful suppression of mismatches, but via non-forceful cover refinement, reducing a global EOC to a tree-like sequence of locally consistent Synchronous Onto-Initiation (SOI) events. The proposed formalism establishes a rigorous mathematical foundation for universal early diagnostics of critical transitions in physical, cognitive, and socio-economic networks based on computing their cohomological invariants.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Statements}
+\begin{description}
+\item[Author Contributions:] Conceptualization, methodology, formal analysis, software implementation, validation, and manuscript preparation---A.P. The author has read and approved the final version of the manuscript.
+\item[Funding:] This research received no external funding.
+\item[Data Availability:] The Python source code and manuscript files reproducing the analytical calculations and simulation results of Section~5 are hosted on GitHub at \url{github.com} and archived on Zenodo (Author ORCID: \href{orcid.org}{0009-0001-2072-1599}).
+\item[Conflicts of Interest:] The author declares no conflict of interest.
+\end{description}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{thebibliography}{99}
+\bibitem{Pankratov2026a}
+Pankratov, A. \emph{Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation}; Zenodo, 2026; \href{doi.org}{DOI: 10.5281/zenodo.24793964}.
+\bibitem{Pankratov2026_survey}
+Pankratov, A. \emph{The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme}; Zenodo, 2026; \href{doi.org}{Concept DOI: 10.5281/zenodo.24891738}.
+\bibitem{Kochen1967}
+Kochen, S.; Specker, E.P. The problem of hidden variables in quantum mechanics. \emph{J. Math. Mech.} \textbf{1967}, \emph{17}, 59--87.
+\bibitem{Aharonov1959}
+Aharonov, Y.; Bohm, D. Significance of electromagnetic potentials in the quantum theory. \emph{Phys. Rev.} \textbf{1959}, \emph{115}, 485--491.
+\bibitem{Landauer1961}
+Landauer, R. Irreversibility and heat generation in the computing process. \emph{IBM J. Res. Dev.} \textbf{1961}, \emph{5}, 183--191.
+\bibitem{Bajaj2026}
+Bajaj, C. The Physics, Information, and Computation of Perennial Learning: Kolmogorov Complexity, Information Distance, and Port-Hamiltonian Thermodynamics. \emph{Entropy} \textbf{2026}, \emph{28}, 551.
+\bibitem{Zaghi2025}
+Zaghi, A. Born's Rule from Contextual Relative-Entropy Minimization. \emph{Entropy} \textbf{2025}, \emph{27}, 898.
+\bibitem{Rissanen1978}
+Rissanen, J. Modeling by shortest data description. \emph{Automatica} \textbf{1978}, \emph{14}, 465--471.
+\bibitem{Li2008}
+Li, M.; Vitányi, P. \emph{An Introduction to Kolmogorov Complexity and Its Applications}, 3rd ed.; Springer: New York, NY, USA, 2008.
+\bibitem{Abramsky2011}
+Abramsky, S.; Brandenburger, A. The sheaf-theoretic structure of non-locality and contextuality. \emph{New J. Phys.} \textbf{2011}, \emph{13}, 113036.
+\bibitem{Rosiak2022}
+Rosiak, D. \emph{Sheaf Theory through Examples}; MIT Press: Cambridge, MA, USA, 2022.
+\bibitem{Kharoof2023}
+Kharoof, A.; Ipek, S.; Okay, C. Topological Methods for Studying Contextuality: $N$-Cycle Scenarios and Beyond. \emph{Entropy} \textbf{2023}, \emph{25}, 1127.
+\bibitem{Scully1982}
+Scully, M.O.; Drühl, K. Quantum eraser: A proposed photon correlation experiment concerning observation and delayed choice'' in quantum mechanics. \emph{Phys. Rev. A} \textbf{1982}, \emph{25}, 2208--2213. \bibitem{Kim2000} Kim, Y.-H.; Yu, R.; Kulik, S.P.; Shih, Y.; Scully, M.O. Delayed choice'' quantum eraser. \emph{Phys. Rev. Lett.} \textbf{2000}, \emph{84}, 1--5.
+\bibitem{North1990}
+North, D.C. \emph{Institutions, Institutional Change and Economic Performance}; Cambridge University Press: Cambridge, UK, 1990.
+\end{thebibliography}
+\end{document}
