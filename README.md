@@ -1,4 +1,4 @@
-# Topological Selection and Forceless Causality: Čech Cohomology and the MDL Variational Principle in Substrateless Onto-Information Theory
+# Topological Selection and Forceless Causality: Čech Cohomology and the MDL Variational Principle in Carrier-Free Onto-Information Theory
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665496.svg)](https://doi.org/10.5281/zenodo.24665496)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
@@ -6,7 +6,7 @@
 [![LaTeX](https://img.shields.io/badge/Paper-LaTeX-008080.svg)](paper/substrateless_oi_cech_mdl.tex)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
 
-Official repository accompanying the paper **"Topological Selection and Forceless Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Substrateless Onto-Information Theory"** by **Anatoly Pankratov** (ORCID: [0009-0001-2072-1599](https://orcid.org/0009-0001-2072-1599)).
+Official repository accompanying the paper **"Topological Selection and Forceless Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Carrier-Free Onto-Information Theory"** by **Anatoly Pankratov** (ORCID: [0009-0001-2072-1599](https://orcid.org/0009-0001-2072-1599)).
 
 * **Permanent Archival Record (Zenodo):** [https://doi.org/10.5281/zenodo.24665496](https://doi.org/10.5281/zenodo.24665496)
 
@@ -14,7 +14,7 @@ Official repository accompanying the paper **"Topological Selection and Forceles
 
 ## Overview
 
-This repository contains the universal LaTeX manuscript and computational benchmarks verifying the **Topological Decay Theorem for Emergent Onto-Complexes (EOCs)** within the paradigm of **Substrateless Onto-Information (OI)**.
+This repository contains the universal LaTeX manuscript and computational benchmarks verifying the **Topological Decay Theorem for Emergent Onto-Complexes (EOCs)** within the paradigm of ** Carrier-Free Onto-Information (OI)**.
 
 By combining **Čech sheaf cohomology** on gauge $\mathcal{A}$-torsors with algorithmic information theory (**Minimum Description Length**, MDL), the model demonstrates how complex physical, cognitive, and institutional systems undergo **forceless phase decay** when internal contextual contradictions generate a non-trivial cohomological obstruction ($[g] \neq 0$).
 
@@ -41,8 +41,8 @@ where:
 ```text
 substrateless-oi-cohomology/
 ├── paper/
-│   ├── substrateless-oi-cohomology.tex    # Complete universal LaTeX source (article class)
-│   ├── substrateless-oi-cohomology.pdf    # Compiled PDF manuscript
+│   ├── carrier-free-oi-cohomology.tex    # Complete universal LaTeX source (article class)
+│   ├── carrier-free-oi-cohomology.pdf    # Compiled PDF manuscript
 │   └── LICENSE-CC-BY-4.0.txt            # CC BY 4.0 license for the paper and theoretical text
 ├── src/
 │   ├── z2_triangle_benchmark.py         # Exact analytical benchmark over Z_2 (Section 4.1)
@@ -62,8 +62,8 @@ substrateless-oi-cohomology/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/a-pankratov/substrateless-oi-cohomology.git
-cd substrateless-oi-cohomology
+git clone https://github.com/a-pankratov/carrier-free-oi-cohomology.git
+cd carrier-free-oi-cohomology
 ```
 
 ### 2. Install Dependencies
@@ -86,8 +86,8 @@ python src/random_graph_phase_decay.py --nodes 12 --prob 0.35 --lambda-rigidity 
 ### 4. Compile the LaTeX Manuscript
 ```bash
 cd paper
-pdflatex substrateless-oi-cohomology.tex
-pdflatex substrateless-oi-cohomology.tex
+pdflatex carrier-free-oi-cohomology.tex
+pdflatex carrier-free-oi-cohomology.tex
 ```
 
 ---
@@ -110,9 +110,9 @@ pdflatex substrateless-oi-cohomology.tex
 If you use, adapt, or build upon the theoretical framework, terminology, or software in this repository, please attribute the author (**Anatoly Pankratov**) and cite:
 
 ```bibtex
-@misc{Pankratov2026SubstratelessOI,
+@misc{Pankratov2026CarrierFreeOI,
   author    = {Pankratov, Anatoly},
-  title     = {Topological Selection and Forceless Causality: {\v{C}}ech Cohomology and the Minimum Description Length Variational Principle in Substrateless Onto-Information Theory},
+  title     = {Topological Selection and Forceless Causality: {\v{C}}ech Cohomology and the Minimum Description Length Variational Principle in Carrier-Free Onto-Information Theory},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24665496},
