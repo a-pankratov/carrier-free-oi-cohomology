@@ -1,0 +1,43 @@
+{
+  "title": "Topological Selection and Forceless Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Carrier-Free Onto-Information Theory",
+  "description": "Formal variational–topological model, LaTeX manuscripts, and Python simulations of Čech cohomology obstructions and Minimum Description Length (MDL) phase decay in Carrier-Free Onto-Information (OI) Theory.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "keywords": [
+    "carrier-free onto-information",
+    "Čech cohomology",
+    "minimum description length",
+    "forceless causality"
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24891738",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}
